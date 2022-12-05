@@ -3,5 +3,7 @@
 * [Linking & Whitelisting](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Addon-List)
 * [Getting Help](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Getting-Help)
 
+***
+
 ### For Developers
 * [Creating Addons](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Creating-Addons)
