@@ -94,7 +94,7 @@ public class ExampleAddon implements DiscordIntegrationAddon {
 ```
 ... and the config class file:
 ```java
-public class VoiceConfig {
+public class ExampleConfig {
     @TomlComment({"Config entry comment", "You can also have multiple lines here"})
     public String exampleMessage = "Hello World";
 }
