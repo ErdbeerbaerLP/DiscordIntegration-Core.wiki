@@ -8,3 +8,5 @@
 
 ### For Developers
 * [Creating Addons](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Creating-Addons)
+* [Working on the Mod](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Contributing)
+* [Supporting older versions](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Legacy-Support)
