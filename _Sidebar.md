@@ -4,6 +4,8 @@
 * [Getting Help](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Getting-Help)
 * [List of Addons](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/Addon-List)
 
+### Advanced
+* [Embed Configuration](https://github.com/ErdbeerbaerLP/DiscordIntegration-Core/wiki/embed-mode)
 ***
 
 ### For Developers
