@@ -79,7 +79,7 @@ public class ExampleAddon implements DiscordIntegrationAddon {
     @Override
     public void load(DiscordIntegration dc) {
         DiscordIntegration.LOGGER.info("Example Addon loaded");
-        cfg = AddonConfigRegistry.loadConfig(VoiceConfig.class, this);
+        cfg = AddonConfigRegistry.loadConfig(ExampleConfig.class, this);
         DiscordIntegration.LOGGER.info(cfg.exampleMessage);
     }
 
