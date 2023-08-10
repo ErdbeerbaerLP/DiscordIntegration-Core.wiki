@@ -38,6 +38,9 @@ author = "ErdbeerbaerLP"
 
 # Description of the Addon (optional)
 description = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras efficitur tellus semper, elementum magna ac, tincidunt risus."
+
+# Required parameter to specify if the addon is compatible with this API version
+APIVersion = 3
 ```
 
 ## Addon class file
@@ -48,18 +51,18 @@ Here a working example of a addon main class
 public class ExampleAddon implements DiscordIntegrationAddon {
 
     @Override
-    public void load(Discord dc) {
-        Variables.LOGGER.info("Example Addon loaded");
+    public void load(DiscordIntegration dc) {
+        DiscordIntegration.LOGGER.info("Example Addon loaded");
     }
 
     @Override
     public void reload() {
-        Variables.LOGGER.info("Example Addon reloaded");
+        DiscordIntegration.LOGGER.info("Example Addon reloaded");
     }
 
     @Override
-    public void unload(Discord dc) {
-        Variables.LOGGER.info("Example Addon unloaded");
+    public void unload(DiscordIntegration dc) {
+        DiscordIntegration.LOGGER.info("Example Addon unloaded");
     }
 
 }
@@ -74,21 +77,21 @@ public class ExampleAddon implements DiscordIntegrationAddon {
     private ExampleConfig cfg;
 
     @Override
-    public void load(Discord dc) {
-        Variables.LOGGER.info("Example Addon loaded");
+    public void load(DiscordIntegration dc) {
+        DiscordIntegration.LOGGER.info("Example Addon loaded");
         cfg = AddonConfigRegistry.loadConfig(VoiceConfig.class, this);
-        Variables.LOGGER.info(cfg.exampleMessage);
+        DiscordIntegration.LOGGER.info(cfg.exampleMessage);
     }
 
     @Override
     public void reload() {
-        Variables.LOGGER.info("Example Addon reloaded");
+        DiscordIntegration.LOGGER.info("Example Addon reloaded");
         cfg = AddonConfigRegistry.loadConfig(cfg,this);
     }
 
     @Override
     public void unload(Discord dc) {
-        Variables.LOGGER.info("Example Addon unloaded");
+        DiscordIntegration.LOGGER.info("Example Addon unloaded");
     }
 }
 ```
