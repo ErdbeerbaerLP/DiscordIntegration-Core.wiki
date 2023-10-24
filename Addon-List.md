@@ -10,4 +10,4 @@ There may be more which are not listed here, try searching with this tag: https:
 ## List of Discord Integration Addons (Modloader specific)
 Here is a list of mods / plugins that directly extend Discord Integration
 * Forge
-  * [MineMineNoMiRoleAssigner](https://github.com/rathmerdominik/MineMineNoMiRoleAssigner) 1.16.5 - An Addon for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi) that synchronizes your character stats with Discord
+  * [MineMineNoMiRoleAssigner](https://github.com/rathmerdominik/MineMineNoMiRoleAssigner) 1.16.5 - An Addon for [Mine Mine no Mi](https://www.curseforge.com/minecraft/mc-mods/mine-mine-no-mi) that synchronizes your character stats with Discord. Currently needs to be compiled yourself
