@@ -11,7 +11,7 @@ repositories {
 2. Add dependency of DiscordIntegration-Core
 ```gradle
 dependencies {
-    compileOnly 'de.erdbeerbaerlp:dcintegration.common:3.0.1'
+    compileOnly 'de.erdbeerbaerlp:dcintegration.common:3.0.4.1'
     compileOnly group: 'org.apache.logging.log4j', name: 'log4j-api', version: '2.17.1'
 }
 ```
