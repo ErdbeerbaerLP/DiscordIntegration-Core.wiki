@@ -1,3 +1,3 @@
-Welcome to the DiscordIntegration wiki!
+This wiki has moved!
 
-Quick Setup: https://erdbeerbaerlp.de/projects/discord-integration/quick-setup
+https://wiki.erdbeerbaerlp.de/dcintegration:root
