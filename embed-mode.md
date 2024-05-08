@@ -1,0 +1,1 @@
+Wiki has moved! https://wiki.erdbeerbaerlp.de/dcintegration:custom-embeds
